@@ -132,4 +132,4 @@ Priority bands: Critical (8+) → High (6–7.9) → Medium (4–5.9) → Low (2
 
 MIT. Use it, fork it, improve it.
 
-If you build something on top of it, send a pull request or message me on [LinkedIn](https://www.linkedin.com/in/richvoller/).
+If you build something on top of it, send a pull request or message me on [LinkedIn](https://www.linkedin.com/in/richardvoller/).
